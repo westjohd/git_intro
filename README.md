@@ -1,1 +1,2 @@
 Derek Westjohn
+westjohd@oregonstate.edu
